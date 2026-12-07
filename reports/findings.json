@@ -1,0 +1,190 @@
+{
+  "base": "https://playwright.dev",
+  "scannedAt": "2026-12-07T18:24:59.182Z",
+  "pages": [
+    {
+      "viewport": "desktop",
+      "path": "/",
+      "status": 200,
+      "meta": {
+        "title": "Fast and reliable end-to-end testing for modern web apps | Playwright",
+        "description": "Web automation and testing for apps, scripts, and AI agents",
+        "h1Count": 1,
+        "lang": "en",
+        "imagesWithoutAlt": 0,
+        "horizontalScroll": false,
+        "nav": {
+          "dcl": 3938,
+          "load": 4026
+        }
+      },
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "a11y": [
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "help": "Heading levels should only increase by one",
+          "nodes": 4,
+          "sample": "<h3>Playwright Test</h3>"
+        }
+      ]
+    },
+    {
+      "viewport": "desktop",
+      "path": "/docs/intro",
+      "status": 200,
+      "meta": {
+        "title": "Installation | Playwright",
+        "description": "Introduction",
+        "h1Count": 1,
+        "lang": "en",
+        "imagesWithoutAlt": 0,
+        "horizontalScroll": false,
+        "nav": {
+          "dcl": 243,
+          "load": 1219
+        }
+      },
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "a11y": []
+    },
+    {
+      "viewport": "desktop",
+      "path": "/docs/writing-tests",
+      "status": 200,
+      "meta": {
+        "title": "Writing tests | Playwright",
+        "description": "Introduction",
+        "h1Count": 1,
+        "lang": "en",
+        "imagesWithoutAlt": 0,
+        "horizontalScroll": false,
+        "nav": {
+          "dcl": 252,
+          "load": 268
+        }
+      },
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "a11y": []
+    },
+    {
+      "viewport": "desktop",
+      "path": "/community/welcome",
+      "status": 200,
+      "meta": {
+        "title": "Welcome | Playwright",
+        "description": "Welcome to the Playwright Community. We are so glad to have you here. In our community section take a look at our videos section to see videos on conference talks, live streams, feature videos and release videos.",
+        "h1Count": 1,
+        "lang": "en",
+        "imagesWithoutAlt": 0,
+        "horizontalScroll": false,
+        "nav": {
+          "dcl": 404,
+          "load": 739
+        }
+      },
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "a11y": []
+    },
+    {
+      "viewport": "mobile",
+      "path": "/",
+      "status": 200,
+      "meta": {
+        "title": "Fast and reliable end-to-end testing for modern web apps | Playwright",
+        "description": "Web automation and testing for apps, scripts, and AI agents",
+        "h1Count": 1,
+        "lang": "en",
+        "imagesWithoutAlt": 0,
+        "horizontalScroll": false,
+        "nav": {
+          "dcl": 1015,
+          "load": 1088
+        }
+      },
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "a11y": [
+        {
+          "id": "heading-order",
+          "impact": "moderate",
+          "help": "Heading levels should only increase by one",
+          "nodes": 4,
+          "sample": "<h3>Playwright Test</h3>"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "path": "/docs/intro",
+      "status": 200,
+      "meta": {
+        "title": "Installation | Playwright",
+        "description": "Introduction",
+        "h1Count": 1,
+        "lang": "en",
+        "imagesWithoutAlt": 0,
+        "horizontalScroll": false,
+        "nav": {
+          "dcl": 190,
+          "load": 251
+        }
+      },
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "a11y": []
+    },
+    {
+      "viewport": "mobile",
+      "path": "/docs/writing-tests",
+      "status": 200,
+      "meta": {
+        "title": "Writing tests | Playwright",
+        "description": "Introduction",
+        "h1Count": 1,
+        "lang": "en",
+        "imagesWithoutAlt": 0,
+        "horizontalScroll": false,
+        "nav": {
+          "dcl": 183,
+          "load": 246
+        }
+      },
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "a11y": []
+    },
+    {
+      "viewport": "mobile",
+      "path": "/community/welcome",
+      "status": 200,
+      "meta": {
+        "title": "Welcome | Playwright",
+        "description": "Welcome to the Playwright Community. We are so glad to have you here. In our community section take a look at our videos section to see videos on conference talks, live streams, feature videos and release videos.",
+        "h1Count": 1,
+        "lang": "en",
+        "imagesWithoutAlt": 0,
+        "horizontalScroll": false,
+        "nav": {
+          "dcl": 234,
+          "load": 349
+        }
+      },
+      "console": [],
+      "failedRequests": [],
+      "badStatus": [],
+      "a11y": []
+    }
+  ]
+}

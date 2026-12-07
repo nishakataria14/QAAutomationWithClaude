@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a defect found during testing
+labels: [bug]
+body:
+  - type: input
+    id: functionality
+    attributes:
+      label: Functionality affected
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options: [Blocker, Critical, Major, Minor, Trivial]
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Functional, UI, Accessibility, Performance, Security, Compatibility]
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment and browser/device
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence (screenshots, trace, logs, related test)

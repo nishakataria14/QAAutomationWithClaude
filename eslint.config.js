@@ -15,5 +15,9 @@ module.exports = [
   },
   js.configs.recommended,
   { languageOptions: { globals: { ...globals.node }, sourceType: 'commonjs' } },
+  {
+    files: ['scripts/explore-findings.js'],
+    languageOptions: { globals: { ...globals.browser, ...globals.node } },
+  },
   { ...playwright.configs['flat/recommended'], files: ['tests/**'] },
 ];
