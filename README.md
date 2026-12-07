@@ -29,3 +29,12 @@ cp .env.example .env   # optional: set BASE_URL
 - `fixtures/` — custom Playwright fixtures
 - `utils/` — helpers and test data (faker)
 - `.github/workflows/playwright.yml` — CI on push and pull request
+
+## More QA tooling
+
+- **Accessibility:** `@axe-core/playwright` (`npm run test:a11y`)
+- **API + schema validation:** Playwright `request` and `ajv` (`npm run test:api`)
+- **Visual regression:** `toHaveScreenshot`, tagged `@visual`; refresh baselines with `npm run test:update-snapshots`. Baselines are per-OS, so CI skips `@visual`.
+- **Data-driven tests:** CSV files in `test-data/` via `utils/csvReader.js`
+- **Reports:** HTML, JUnit (`test-results/junit.xml`) and Allure (`npm run allure:generate`, then `npm run allure:open`; needs Java)
+- **Quality gates:** ESLint, Prettier, TypeScript typecheck (`npm run typecheck`), Husky + lint-staged pre-commit hook

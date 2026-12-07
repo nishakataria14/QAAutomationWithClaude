@@ -5,3 +5,5 @@ blob-report/
 playwright/.cache/
 .env
 .claude/settings.local.json
+allure-results/
+allure-report/
