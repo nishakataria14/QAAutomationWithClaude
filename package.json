@@ -1,0 +1,20 @@
+﻿{
+  "name": "qa-automation-with-claude",
+  "version": "1.0.0",
+  "description": "QA automation with Playwright and Node.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "test:chrome": "playwright test --project=chrome",
+    "report": "playwright show-report"
+  },
+  "keywords": ["qa", "automation", "playwright"],
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "dotenv": "^18.0.10"
+  }
+}
+
