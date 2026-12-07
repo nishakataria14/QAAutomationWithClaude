@@ -1,22 +1,31 @@
 # QA Automation With Claude
 
-Browser test automation using Node.js and Playwright.
+Browser and API test automation using Node.js and Playwright (Chromium, Chrome, Firefox, WebKit).
 
 ## Setup
 
 ```bash
 npm install
 npx playwright install
+cp .env.example .env   # optional: set BASE_URL
 ```
 
-## Run tests
+## Commands
 
-```bash
-npm test                 # all browsers, headless
-npm run test:headed      # visible browser
-npm run test:chromium    # Chromium only
-npm run test:chrome      # Google Chrome only
-npm run report           # open HTML report
-```
+| Command                                                   | Purpose                          |
+| --------------------------------------------------------- | -------------------------------- |
+| `npm test`                                                | Run all tests on all browsers    |
+| `npm run test:headed`                                     | Run with a visible browser       |
+| `npm run test:ui`                                         | Playwright UI mode               |
+| `npm run test:chromium` / `chrome` / `firefox` / `webkit` | Run on a single browser          |
+| `npm run codegen`                                         | Record a test by clicking around |
+| `npm run report`                                          | Open the HTML report             |
+| `npm run lint` / `npm run format`                         | ESLint / Prettier                |
 
-Tests live in `tests/`. Config is in `playwright.config.js`. Copy `.env.example` to `.env` to set `BASE_URL`.
+## Structure
+
+- `tests/` — spec files (UI and API)
+- `pages/` — page objects
+- `fixtures/` — custom Playwright fixtures
+- `utils/` — helpers and test data (faker)
+- `.github/workflows/playwright.yml` — CI on push and pull request
