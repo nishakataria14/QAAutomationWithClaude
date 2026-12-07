@@ -22,7 +22,10 @@
     "allure:generate": "allure generate allure-results --clean -o allure-report",
     "allure:open": "allure open allure-report",
     "prepare": "husky",
-    "test:ci": "cross-env CI=true playwright test"
+    "test:ci": "cross-env CI=true playwright test",
+    "report:summary": "node scripts/generate-summary.js",
+    "test:perf": "playwright test --grep @perf",
+    "test:full": "playwright test; node scripts/generate-summary.js; allure generate allure-results --clean -o allure-report"
   },
   "keywords": [
     "qa",

@@ -11,6 +11,7 @@ module.exports = defineConfig({
   reporter: [
     ['html', { open: 'never' }],
     ['list'],
+    ['json', { outputFile: 'test-results/results.json' }],
     ['junit', { outputFile: 'test-results/junit.xml' }],
     ['allure-playwright', { resultsDir: 'allure-results' }],
   ],
@@ -25,5 +26,7 @@ module.exports = defineConfig({
     { name: 'chrome', use: { ...devices['Desktop Chrome'], channel: 'chrome' } },
     { name: 'firefox', use: { ...devices['Desktop Firefox'] } },
     { name: 'webkit', use: { ...devices['Desktop Safari'] } },
+    { name: 'mobile-chrome', use: { ...devices['Pixel 7'] }, grepInvert: /@visual/ },
+    { name: 'mobile-safari', use: { ...devices['iPhone 14'] }, grepInvert: /@visual/ },
   ],
 });

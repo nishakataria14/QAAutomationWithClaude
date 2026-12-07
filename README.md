@@ -38,3 +38,7 @@ cp .env.example .env   # optional: set BASE_URL
 - **Data-driven tests:** CSV files in `test-data/` via `utils/csvReader.js`
 - **Reports:** HTML, JUnit (`test-results/junit.xml`) and Allure (`npm run allure:generate`, then `npm run allure:open`; needs Java)
 - **Quality gates:** ESLint, Prettier, TypeScript typecheck (`npm run typecheck`), Husky + lint-staged pre-commit hook
+
+## Reports
+
+`npm run test:full` runs everything and produces: Playwright HTML (`npm run report`), Allure (`npm run allure:open`), JUnit XML and JSON in `test-results/`, and a summary in `reports/summary.md` / `reports/summary.html`. Extra checks: mobile Chrome/Safari projects, performance budgets (`npm run test:perf`), console-error and broken-link health tests.
